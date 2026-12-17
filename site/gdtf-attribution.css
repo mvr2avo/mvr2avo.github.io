@@ -1,0 +1,12 @@
+.gdtf-attribution {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.gdtf-attribution a {
+  flex: none;
+}
+.gdtf-attribution img {
+  display: block;
+}
